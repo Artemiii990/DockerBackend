@@ -1,0 +1,6 @@
+@DockerFile_HostAddress = http://localhost:5063
+
+GET {{DockerFile_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
